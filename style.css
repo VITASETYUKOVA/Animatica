@@ -179,8 +179,8 @@ body.show .rated-text span:nth-child(2) {
     width: 150px;
     position: absolute;
     opacity: 0;
-    transform: translateY(-100px) rotate(-10deg);
-    transition: all 0.8s ease;
+    transform: translateY(-120px) rotate(-15deg);
+    transition: all 1.2s ease-out;;
 }
 
 .pink {
@@ -210,32 +210,32 @@ body.show .rated-text span:nth-child(2) {
 
 .show .pink {
     opacity: 1;
-    transform: translateY(0) rotate(0deg);
+    transform: translateY(0) rotate(8deg);
     transition-delay: 0.2s;
 }
 
 .show .pink2 {
     opacity: 1;
-    transform: translateY(0) rotate(0deg);
+    transform: translateY(0) rotate(-12deg);
     transition-delay: 0.4s;
 }
 
 .show .blue {
     opacity: 1;
-    transform: translateY(0) rotate(0deg);
+    transform: translateY(0) rotate(6deg);
     transition-delay: 0.6s;
 }
 
 .show .orange {
     opacity: 1;
-    transform: translateY(0) rotate(0deg);
+    transform: translateY(0) rotate(-9deg);
     transition-delay: 0.8s;
 }
 
 .show .orange2 {
     opacity: 1;
-    transform: translateY(0) rotate(0deg);
-    transition-delay: 1s;
+    transform: translateY(0) rotate(11deg);
+       transition-delay: 1s;
 }
 
 .features {
